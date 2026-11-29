@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember &amp; Gale — Duel of the Twin Storms</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0b0b14; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #stage { width: 1280px; height: 720px; max-width: 100vw; max-height: 100vh; }
+  canvas { display: block; width: 100%; height: 100%; image-rendering: auto; background: #101018; }
+</style>
+</head>
+<body>
+<!-- 1280x720 stage. The game reads ?shot=cover|select|ko|super to render one
+     frozen staged frame for the screenshots (see game/src/shots.js); without
+     it, the live game runs on a fixed 60 Hz loop (game/src/main.js). -->
+<div id="stage"><canvas id="game" width="1280" height="720"></canvas></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
